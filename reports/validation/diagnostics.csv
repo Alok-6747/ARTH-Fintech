@@ -1,0 +1,2 @@
+rows,roc_auc,brier,average_precision,scope
+2000,0.9704982801142263,0.054575287304026124,0.8170786775866064,"Original synthetic test split; previously used for policy selection, not independent validation"

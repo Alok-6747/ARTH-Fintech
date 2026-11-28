@@ -1,0 +1,6 @@
+business_type,customers,avg_revenue,avg_profit,avg_margin,avg_debt_burden,avg_dscr,avg_credit_score
+Manufacturing,1976,547569.49,121036.66,0.22,0.42,1.48,696.19
+Restaurant,2000,545308.0,121979.32,0.22,0.43,1.49,701.47
+Retail,1994,561301.35,124913.96,0.22,0.43,1.48,698.09
+Services,2024,550755.28,123758.16,0.22,0.42,1.5,700.31
+Wholesale,2006,550884.21,125613.44,0.23,0.42,1.5,699.7

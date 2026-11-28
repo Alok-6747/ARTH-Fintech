@@ -1,0 +1,85 @@
+{
+    "application": {
+        "business_type": "Retail",
+        "monthly_revenue": 800000,
+        "operating_expenses": 560000,
+        "existing_emi": 40000,
+        "cash_reserves": 600000,
+        "requested_loan": 1000000,
+        "credit_score": 750,
+        "business_age": 6,
+        "loan_tenure": 24,
+        "annual_interest_rate": 0.18,
+        "past_late_payments": 1
+    },
+    "financial_health": {
+        "operating_profit": 240000.0,
+        "profit_margin": 0.3,
+        "proposed_emi": 49924.101969508985,
+        "total_monthly_emi": 89924.10196950898,
+        "dscr_proxy": 2.6689173952649314,
+        "post_loan_surplus": 150075.89803049102
+    },
+    "credit_risk": {
+        "probability_of_default": 0.02209927422782453,
+        "policy_threshold": 0.07
+    },
+    "profitability": {
+        "exposure_at_default": 1000000,
+        "loss_given_default": 0.6,
+        "expected_credit_loss": 13259.564536694716,
+        "expected_interest_income": 176022.13063899157,
+        "funding_cost": 100000.0,
+        "operating_cost": 20000.0,
+        "expected_profit": 42762.566102296856,
+        "expected_roi": 0.04276256610229685
+    },
+    "decision": "Approve",
+    "decision_reasons": [
+        "Positive expected profitability",
+        "PD within simulated policy threshold",
+        "Adequate repayment capacity"
+    ],
+    "stress_test": [
+        {
+            "revenue_decline_pct": 0,
+            "stressed_revenue": 800000,
+            "stressed_profit": 240000,
+            "stressed_dscr": 2.6689173952649314,
+            "post_loan_surplus": 150075.89803049102,
+            "repayment_capacity": "Adequate"
+        },
+        {
+            "revenue_decline_pct": 10.0,
+            "stressed_revenue": 720000.0,
+            "stressed_profit": 160000.0,
+            "stressed_dscr": 1.7792782635099544,
+            "post_loan_surplus": 70075.89803049102,
+            "repayment_capacity": "Adequate"
+        },
+        {
+            "revenue_decline_pct": 20.0,
+            "stressed_revenue": 640000.0,
+            "stressed_profit": 80000.0,
+            "stressed_dscr": 0.8896391317549772,
+            "post_loan_surplus": -9924.101969508978,
+            "repayment_capacity": "Insufficient"
+        },
+        {
+            "revenue_decline_pct": 30.0,
+            "stressed_revenue": 560000.0,
+            "stressed_profit": 0.0,
+            "stressed_dscr": 0.0,
+            "post_loan_surplus": -89924.10196950898,
+            "repayment_capacity": "Insufficient"
+        },
+        {
+            "revenue_decline_pct": 40.0,
+            "stressed_revenue": 480000.0,
+            "stressed_profit": -80000.0,
+            "stressed_dscr": -0.8896391317549772,
+            "post_loan_surplus": -169924.10196950898,
+            "repayment_capacity": "Insufficient"
+        }
+    ]
+}
